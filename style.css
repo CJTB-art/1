@@ -1,0 +1,290 @@
+/* ==================== RESET ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ==================== SCREENS ==================== */
+.screen {
+  display: none; /* hide all screens by default */
+}
+
+.screen.active {
+  display: flex; /* show active screen */
+  flex-direction: column;
+  justify-content: center; /* center vertically */
+  align-items: center; /* center horizontally */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ==================== HOME SCREEN ==================== */
+#home h1 {
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+p {
+  text-align: center;
+}
+
+#home h3 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* ==================== UNIFORM BUTTON STYLING ==================== */
+button {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition: 0.3s;
+  cursor: pointer;
+  border-radius: 10px;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1em;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.buttons {
+  text-align: center;
+}
+
+.buttons button {
+  margin: 10px;
+  padding: 12px 25px;
+  font-size: 1em;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  background-color: #4caf50;
+  color: white;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  background-color: #45a049;
+}
+
+/* ==================== LAWS OF EXPONENTS ==================== */
+.law {
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.law h3 {
+  background-color: #f1f1f1;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.law-details {
+  padding: 10px 15px;
+  background-color: #fafafa;
+  border-left: 3px solid #4caf50;
+  margin-top: 5px;
+  border-radius: 5px;
+}
+
+/* ==================== LEVEL SCREEN ==================== */
+#level-screen h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#instructions {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Problem box */
+#problem {
+  border: 1px dashed #888;
+  padding: 12px;
+  min-height: 60px;
+  width: 50%; /* box width */
+  font-size: 1.5em;
+  margin-bottom: 20px; /* space below */
+  background-color: #fff;
+  border-radius: 8px;
+  text-align: center;
+  justify-content: center;
+  cursor: text; /* shows editable cursor */
+}
+
+/* Choices buttons */
+#choices-container button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  font-size: 1em;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 1px solid #4caf50;
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+#choices-container button:hover {
+  background-color: #4caf50;
+  color: white;
+}
+
+/* Feedback */
+#feedback {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Next button */
+#next-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  border-radius: 10px;
+  border: none;
+  background-color: #2196f3;
+  color: white;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ==================== LESSON BUTTONS ==================== */
+#lesson-buttons {
+  display: flex;
+  flex-direction: column; /* stack buttons vertically */
+  align-items: center; /* center horizontally */
+  gap: 15px; /* space between buttons */
+  margin-top: 20px;
+}
+
+#lesson-buttons button {
+  padding: 12px 25px;
+  font-size: 1em;
+  border-radius: 10px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 80%; /* buttons have consistent width */
+  max-width: 300px; /* optional max width for larger screens */
+}
+
+#lesson-buttons button:hover {
+  background-color: #45a049;
+}
+
+#next-btn:hover {
+  background-color: #1976d2;
+}
+
+/* Back button */
+.back-btn {
+  margin-top: 20px;
+  padding: 8px 15px;
+  font-size: 0.9em;
+  cursor: pointer;
+  border-radius: 10px;
+  border: none;
+  background-color: #9e9e9e;
+  color: white;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.back-btn:hover {
+  background-color: #7e7e7e;
+}
+
+/* ==================== HEALTH BAR ==================== */
+.health-bar-container {
+  width: 100%;
+  height: 25px;
+  background-color: #ddd;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+#health-bar {
+  height: 100%;
+  width: 100%;
+  background-color: red;
+  border-radius: 12px;
+  transition: width 0.3s;
+}
+
+#health-text {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: bold;
+  color: white;
+  line-height: 25px;
+}
+
+/* ==================== HISTORY SCREEN ==================== */
+#history-screen h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#history-screen p {
+  text-align: center;
+}
+
+/* Full-screen example overlay */
+#example-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 2em;
+  text-align: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+#example-overlay button {
+  margin-top: 30px;
+  font-size: 1em;
+  background-color: #4caf50;
+  color: white;
+}
+
+#example-overlay button:hover {
+  background-color: #45a049;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media screen and (max-width: 600px) {
+  .buttons button,
+  #choices-container button {
+    font-size: 0.9em;
+    padding: 10px;
+  }
+
+  #problem1 {
+    font-size: 1em;
+  }
+}

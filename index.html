@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exponent Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#4CAF50" />
+  </head>
+  <body>
+    <!-- HOME SCREEN -->
+    <section id="home" class="screen active">
+      <h1>Exponent Game</h1>
+      <h3>Identifying Correct Rule in Simplifying Algebraic Expressions</h3>
+      <div class="buttons">
+        <button id="start-game-btn">Start Game ▶</button>
+        <button id="review-btn">Lesson</button>
+        <button id="history-btn">History</button>
+      </div>
+    </section>
+
+    <!-- LAWS OF EXPONENTS SCREEN -->
+    <section id="laws-screen" class="screen">
+      <h1>Laws of Exponents</h1>
+
+      <div class="law" data-law="product">
+        <h3>1. Product Rule</h3>
+        <p>(click to view example)</p>
+        <div class="law-details" style="display: none">
+          <p>Rule: (a<sup>m</sup>)(a<sup>n</sup>) = a<sup>m+n</sup></p>
+          <p>Example: a<sup>3</sup> × a<sup>4</sup></p>
+          <p>Step 1: Identify same base → a</p>
+          <p>Step 2: Add exponents → 3 + 4 = 7</p>
+          <p>Answer: a<sup>7</sup></p>
+        </div>
+      </div>
+
+      <div class="law" data-law="power-of-power">
+        <h3>2. Power Rule</h3>
+        <p>(click to view example)</p>
+        <div class="law-details" style="display: none">
+          <p>Rule: (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup></p>
+          <p>Example: (a<sup>2</sup>)<sup>3</sup></p>
+          <p>Step 1: Multiply exponents → 2 × 3 = 6</p>
+          <p>Answer: a<sup>6</sup></p>
+        </div>
+      </div>
+
+      <div class="law" data-law="power-of-product">
+        <h3>3. Power of a Product Rule</h3>
+        <p>(click to view example)</p>
+        <div class="law-details" style="display: none">
+          <p>Rule: (ab)<sup>n</sup> = a<sup>n</sup>b<sup>n</sup></p>
+          <p>Example: (xy)<sup>3</sup></p>
+          <p>Step 1: Apply power to each factor → x<sup>3</sup>y<sup>3</sup></p>
+          <p>Answer: x<sup>3</sup>y<sup>3</sup></p>
+        </div>
+      </div>
+
+      <div class="law" data-law="quotient">
+        <h3>4. Quotient Rule</h3>
+        <p>(click to view example)</p>
+        <div class="law-details" style="display: none">
+          <p>Rule: a<sup>m</sup> / a<sup>n</sup> = a<sup>m-n</sup></p>
+          <p>Example: a<sup>7</sup> ÷ a<sup>3</sup></p>
+          <p>Step 1: Identify same base → a</p>
+          <p>Step 2: Subtract exponents → 7 - 3 = 4</p>
+          <p>Answer: a<sup>4</sup></p>
+        </div>
+      </div>
+
+      <div class="law" data-law="zero-exponent">
+        <h3>5. Power of a Quotient Rule</h3>
+        <p>(click to view example)</p>
+        <div class="law-details" style="display: none">
+          <p>Rule: a<sup>0</sup> = 1</p>
+          <p>Example: 7<sup>0</sup></p>
+          <p>Answer: 1</p>
+        </div>
+      </div>
+
+      <button class="back-btn">← Home</button>
+    </section>
+
+    <!-- LEVEL SCREEN -->
+    <section id="level-screen" class="screen">
+      <div class="health-bar-container">
+        <div id="health-bar"></div>
+        <span id="health-text">50/50</span>
+      </div>
+      <h2 id="level-title">Level 1</h2>
+      <p id="instructions">
+        Identify the law of exponents used in the example below. You may edit
+        it.
+      </p>
+
+      <!-- Editable problem -->
+      <h3
+        id="problem"
+        style="border: 1px dashed #888; padding: 8px; min-height: 40px"
+      >
+        a<sup>3</sup> × a<sup>2</sup>
+      </h3>
+
+      <div id="choices-container"></div>
+      <p id="feedback"></p>
+      <button id="next-btn" style="display: none">Next ▶</button>
+      <button class="back-btn">← Home</button>
+    </section>
+
+    <!-- HISTORY SCREEN -->
+    <section id="history-screen" class="screen">
+      <h1>Game History</h1>
+      <p>No history yet.</p>
+      <button class="back-btn">← Home</button>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
